@@ -1,6 +1,6 @@
 Welcome to the flutter_train_tracker_app wiki!
 
-This is a fancy gym exercise register coded in fluter where the user access to the main_screen, login with aws (which is developed with amplify) and can save new entries as well as capture the previous ones.
+This is a fancy gym training tracker, coded in fluter where the user access to the main_screen, login with aws (which is developed with amplify) and can save new entries as well as capture the previous ones.
 There is a ExerciseCard component which define the logic of how to display each field in the cards of both saved entries and the new ones.
 Also there is a MuscleDateSelector component to select both a muscle and a date.
 All the data, exercises fetched, muscle and date selected, is shared along the app through providers.
